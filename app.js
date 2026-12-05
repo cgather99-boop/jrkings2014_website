@@ -948,9 +948,12 @@ async function init() {
     renderProgress(data.goal);
     renderSocial(data.social);
 
-    renderDonorTicker(data.donorTicker, data.players);
+    // A player marked "active": false (set by the finances app when they leave the team) isn't shown anywhere.
+    const players = (data.players || []).filter((p) => p?.active !== false);
+
+    renderDonorTicker(data.donorTicker, players);
     renderTeamPhoto(data.teamPhoto);
-    renderFundraisingAlert(data.fundraisingAlert, data.players, data.team);
+    renderFundraisingAlert(data.fundraisingAlert, players, data.team);
     renderAbout(data.about);
     renderFiftyFifty(data.fiftyFifty);
     renderSurfboard(data.surfboard);
@@ -958,7 +961,7 @@ async function init() {
     renderSponsors(data.sponsors, data.team?.contactEmail);
     renderGoKings(data.kingsGame, data.team?.contactEmail);
 
-    renderPlayers(data.players);
+    renderPlayers(players);
 
     // Sections appear only after data.json loads, so the browser's own jump to #fifty-fifty etc. misses them.
     if (location.hash) document.getElementById(location.hash.slice(1))?.scrollIntoView();
