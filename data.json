@@ -208,7 +208,9 @@
     "text": "Thank you to the businesses helping our players get to Quebec!",
     "contactText": "Interested in sponsoring the team? Email us",
     "tiers": [
-      { "level": "Gold", "sponsors": [] },
+      { "level": "Gold", "sponsors": [
+        { "name": "Adoumié Family Foundation", "logo": "Images/Adoumie Logo.PNG", "url": "" }
+      ] },
       { "level": "Silver", "sponsors": [] },
       { "level": "Bronze", "sponsors": [
         { "name": "RAD - Rapid Athlete Development", "logo": "Images/RAD Logo Bronze Sponsor.png", "url": "" }
