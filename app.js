@@ -133,12 +133,14 @@ const HEADER_HTML = `
     </a>
     <div class="progress-block">
       <div class="progress-stats">
-        <span><strong id="raised">$0</strong> raised of <span id="target">$0</span></span>
+        <span><strong id="raised">$0</strong> raised<span id="planned-text" hidden> + <strong id="planned" class="planned-amount">$0</strong> planned</span> of <span id="target">$0</span></span>
         <span class="progress-meta"><strong id="percent">0%</strong> · <span id="days-left"></span></span>
       </div>
       <div id="progress" class="progress-track" role="progressbar" aria-label="Fundraising progress" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0">
         <div id="progress-fill" class="progress-fill"></div>
+        <div id="progress-planned" class="progress-planned"></div>
       </div>
+      <p id="progress-key" class="progress-key" hidden><span><i></i>Raised</span><span><i class="planned"></i>Planned, not yet received</span></p>
       <p id="goal-purpose" class="goal-purpose"></p>
     </div>
     <div id="header-social" class="header-social" aria-label="Follow the team"></div>
@@ -231,17 +233,26 @@ function renderHeader(team = {}) {
 function renderProgress(goal = {}) {
   const target = Number(goal.target) || 0;
   const raised = Number(goal.raised) || 0;
+  // Income the team expects but hasn't banked yet, net of planned payouts (set when the finances are published).
+  const planned = Math.max(Number(goal.planned) || 0, 0);
   const pct = target > 0 ? Math.round((raised / target) * 100) : 0;
+  const pctWithPlanned = target > 0 ? Math.round(((raised + planned) / target) * 100) : 0;
   const fillPct = Math.min(pct, 100);
+  const plannedPct = target > 0 ? Math.max(Math.min((planned / target) * 100, 100 - fillPct), 0) : 0;
 
   $('raised').textContent = money.format(raised);
   $('target').textContent = money.format(target);
-  $('percent').textContent = `${pct}%`;
+  $('planned').textContent = money.format(planned);
+  $('planned-text').hidden = !planned;
+  $('progress-key').hidden = !planned;
+  $('percent').textContent = planned ? `${pct}% (${pctWithPlanned}% with planned)` : `${pct}%`;
   $('goal-purpose').textContent = goal.purpose || '';
 
   const bar = $('progress');
   bar.setAttribute('aria-valuenow', String(fillPct));
-  bar.setAttribute('aria-valuetext', `${money.format(raised)} of ${money.format(target)} raised`);
+  bar.setAttribute('aria-valuetext', planned
+    ? `${money.format(raised)} raised and ${money.format(planned)} planned of ${money.format(target)}`
+    : `${money.format(raised)} of ${money.format(target)} raised`);
 
   if (goal.deadline) {
     const left = daysBetween(today(), parseDate(goal.deadline));
@@ -252,6 +263,8 @@ function renderProgress(goal = {}) {
   // Animate from 0 on the next frame.
   requestAnimationFrame(() => requestAnimationFrame(() => {
     $('progress-fill').style.width = `${fillPct}%`;
+    $('progress-planned').style.width = `${plannedPct}%`;
+    $('progress').classList.toggle('has-planned', plannedPct > 0);
   }));
 }
 

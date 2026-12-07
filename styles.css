@@ -70,6 +70,7 @@ section[id] { scroll-margin-top: calc(var(--header-h) + 16px); }
 .progress-meta { color: var(--muted); }
 
 .progress-track {
+  display: flex;
   height: 20px;
   background: var(--primary-tint);
   border: 2px solid var(--primary);
@@ -83,6 +84,21 @@ section[id] { scroll-margin-top: calc(var(--header-h) + 16px); }
   border-radius: 999px;
   transition: width 1.4s cubic-bezier(0.22, 1, 0.36, 1);
 }
+/* Planned income (expected, not yet in the bank) stacks after the raised fill in a paler accent. */
+.progress-planned {
+  height: 100%;
+  width: 0;
+  background: color-mix(in srgb, var(--accent), #fff 60%);
+  border-radius: 0 999px 999px 0;
+  transition: width 1.4s cubic-bezier(0.22, 1, 0.36, 1);
+}
+.progress-track.has-planned .progress-fill { border-radius: 999px 0 0 999px; }
+.progress-stats .planned-amount { color: inherit; }
+.progress-key { display: flex; flex-wrap: wrap; gap: 4px 14px; margin: 6px 0 0; font-size: 0.8rem; opacity: 0.9; }
+.progress-key[hidden] { display: none; }
+.progress-key span { display: inline-flex; align-items: center; gap: 5px; }
+.progress-key i { display: inline-block; width: 12px; height: 8px; border-radius: 2px; background: var(--accent); }
+.progress-key i.planned { background: color-mix(in srgb, var(--accent), #fff 60%); }
 .goal-purpose { margin: 4px 0 0; font-size: 0.8rem; color: var(--muted); }
 
 .header-social { grid-area: social; display: flex; gap: 8px; justify-self: end; }
@@ -1151,7 +1167,7 @@ a.pay-card:hover, button.pay-card:hover { border-color: var(--primary); }
 }
 
 @media (prefers-reduced-motion: reduce) {
-  .progress-fill { transition: none; }
+  .progress-fill, .progress-planned { transition: none; }
   .fifty-sparkles i, .fifty-ticket, .fifty-btn, .fifty-btn:hover { animation: none; }
   .go-kings::before, .go-kings-crown { animation: none; }
   .surf-board, .surf-waves, .surf-photo { animation: none; }
