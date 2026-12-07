@@ -171,8 +171,9 @@
   },
 
   "goal": {
-    "target": 50000,
+    "target": 48085,
     "raised": 21720,
+    "planned": 13800,
     "purpose": "Help us make it to Quebec!",
     "deadline": "2027-02-08"
   },

@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <!-- Exported from the Jr Kings 2014 AAA finances app on Dec 4, 2026 9:59 AM.
+  <!-- Exported from the Jr Kings 2014 AAA finances app on Dec 6, 2026 9:42 PM.
        Don't edit this file: use "Export HTML" in the finances app again to update it. -->
   
   <base href="../">
@@ -64,6 +64,11 @@
     .rpt-goal-pct strong { color: var(--primary); }
     .rpt-goal-bar { height: 22px; border: 2px solid var(--primary); border-radius: 999px; background: var(--primary-tint); overflow: hidden; }
     .rpt-goal-fill { height: 100%; min-width: 18px; border-radius: 999px; background: var(--accent); }
+    .rpt-goal-bar { display: flex; }
+    .rpt-goal-fill.planned { min-width: 0; background: color-mix(in srgb, var(--accent), #fff 55%); }
+    .rpt-goal-raised strong.rpt-planned { color: color-mix(in srgb, var(--accent), #000 30%); }
+    .rpt-key { display: inline-block; width: 14px; height: 10px; border-radius: 3px; margin-right: 6px; background: var(--accent); }
+    .rpt-key.planned { background: color-mix(in srgb, var(--accent), #fff 55%); }
     .rpt-chart { display: block; width: 100%; height: auto; }
     .rpt-chip { display: inline-block; font-size: 0.78rem; font-weight: 700; padding: 2px 8px; border-radius: 999px; white-space: nowrap; }
     .rpt-chip.pos { background: #e7f4ec; color: #1f5e42; }
@@ -139,7 +144,7 @@
 
 <section class="card" aria-labelledby="rpt-title">
   <h1 id="rpt-title">Extra Skaters at Practice</h1>
-  <p class="rpt-meta">August 15, 2026 – December 4, 2026 · Updated December 4, 2026</p>
+  <p class="rpt-meta">August 15, 2026 – December 6, 2026 · Updated December 6, 2026</p>
   <p class="rpt-intro">Extra skaters who join a team practice pay $60.00 each.
     This page shows every practice, how many extra skaters came, and what has been paid.</p>
   <div class="rpt-stats">

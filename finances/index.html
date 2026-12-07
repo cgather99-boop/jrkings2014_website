@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <!-- Exported from the Jr Kings 2014 AAA finances app on Dec 4, 2026 9:59 AM.
+  <!-- Exported from the Jr Kings 2014 AAA finances app on Dec 6, 2026 9:42 PM.
        Don't edit this file: use "Export HTML" in the finances app again to update it. -->
   
   <base href="../">
@@ -64,6 +64,11 @@
     .rpt-goal-pct strong { color: var(--primary); }
     .rpt-goal-bar { height: 22px; border: 2px solid var(--primary); border-radius: 999px; background: var(--primary-tint); overflow: hidden; }
     .rpt-goal-fill { height: 100%; min-width: 18px; border-radius: 999px; background: var(--accent); }
+    .rpt-goal-bar { display: flex; }
+    .rpt-goal-fill.planned { min-width: 0; background: color-mix(in srgb, var(--accent), #fff 55%); }
+    .rpt-goal-raised strong.rpt-planned { color: color-mix(in srgb, var(--accent), #000 30%); }
+    .rpt-key { display: inline-block; width: 14px; height: 10px; border-radius: 3px; margin-right: 6px; background: var(--accent); }
+    .rpt-key.planned { background: color-mix(in srgb, var(--accent), #fff 55%); }
     .rpt-chart { display: block; width: 100%; height: auto; }
     .rpt-chip { display: inline-block; font-size: 0.78rem; font-weight: 700; padding: 2px 8px; border-radius: 999px; white-space: nowrap; }
     .rpt-chip.pos { background: #e7f4ec; color: #1f5e42; }
@@ -141,7 +146,7 @@
   <div class="rpt-title-row">
     <h1 id="rpt-title">Quebec Finances</h1>
   </div>
-  <p class="rpt-meta">October 1, 2026 – December 4, 2026 · Updated December 4, 2026</p>
+  <p class="rpt-meta">October 1, 2026 – December 6, 2026 · Updated December 6, 2026</p>
   <p class="rpt-intro">Where the money for the Quebec tournament comes from and where it goes. Figures come from the team&#x27;s Quebec bank accounts.</p>
   <div class="rpt-stats">
     <div class="rpt-stat"><div class="label">Starting balance</div><div class="value">$0.00</div></div>
@@ -149,9 +154,9 @@
     <div class="rpt-stat"><div class="label">Money in</div><div class="value pos">$21,720.23</div></div>
     <div class="rpt-stat"><div class="label">Money out</div><div class="value neg">$6,189.90</div></div>
     <div class="rpt-stat"><div class="label">Balance</div><div class="value">$15,447.91</div>
-      <div class="sub">as of Dec 4</div></div>
+      <div class="sub">as of Dec 6</div></div>
     
-    <div class="rpt-stat"><div class="label">Projected balance</div><div class="value">$15,447.91</div>
+    <div class="rpt-stat"><div class="label">Projected balance</div><div class="value">$29,247.91</div>
       <div class="sub">after expected payments</div></div>
     
   </div>
@@ -162,14 +167,20 @@
 
   <h2 id="rpt-goal-title">Fundraising goal: Quebec Budget</h2>
   <div class="rpt-goal-head">
-    <span class="rpt-goal-raised"><strong>$21,720</strong> raised of $58,475</span>
+    <span class="rpt-goal-raised"><strong>$21,720</strong> raised + <strong class="rpt-planned">$13,800</strong> planned of $58,475</span>
     <span class="rpt-goal-pct"><strong>37%</strong> of the goal · $36,755 to go</span>
   </div>
   <div class="rpt-goal-bar" role="progressbar" aria-valuemin="0" aria-valuemax="100"
        aria-valuenow="37"
        aria-label="$21,720 raised of $58,475">
     <div class="rpt-goal-fill" style="width: 37.1%"></div>
+    <div class="rpt-goal-fill planned" style="width: 23.6%"></div>
   </div>
+  
+  <p class="rpt-note"><span class="rpt-key"></span>Raised $21,720
+    &nbsp; <span class="rpt-key planned"></span>Planned, not yet received (after payouts) $13,800
+    &nbsp;· 61% of the goal with planned</p>
+  
   <p class="rpt-intro">Your support helps with tournament costs, transportation, and lodging. Every dollar helps!</p>
   <p class="rpt-note">Money raised from October 1, 2026 to February 28, 2027,
     compared with the total planned budget.</p>
@@ -179,7 +190,7 @@
 
 <section class="card" aria-labelledby="rpt-balance-title">
   <h2 id="rpt-balance-title">Balance over time</h2>
-  <svg class="rpt-chart" role="img" aria-label="Bank balance over time" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 500.8825 207.547331" xmlns="http://www.w3.org/2000/svg" version="1.1">
+  <svg class="rpt-chart" role="img" aria-label="Bank balance over time" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 500.8825 206.808" xmlns="http://www.w3.org/2000/svg" version="1.1">
  <metadata>
   <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
    <cc:Work>
@@ -198,8 +209,8 @@
  </defs>
  <g id="figure_1">
   <g id="patch_1">
-   <path d="M 0 207.547331 
-L 500.8825 207.547331 
+   <path d="M 0 206.808 
+L 500.8825 206.808 
 L 500.8825 0 
 L 0 0 
 z
@@ -207,10 +218,10 @@ z
   </g>
   <g id="axes_1">
    <g id="patch_2">
-    <path d="M 47.2825 185.347331 
-L 493.6825 185.347331 
-L 493.6825 7.939331 
-L 47.2825 7.939331 
+    <path d="M 47.2825 184.608 
+L 493.6825 184.608 
+L 493.6825 7.2 
+L 47.2825 7.2 
 z
 " style="fill: #ffffff"/>
    </g>
@@ -223,50 +234,50 @@ L 0 3.5
 " style="stroke: #5b6470; stroke-width: 0.8"/>
       </defs>
       <g>
-       <use xlink:href="#m81ba357302" x="47.2825" y="185.347331" style="fill: #5b6470; stroke: #5b6470; stroke-width: 0.8"/>
+       <use xlink:href="#m81ba357302" x="47.2825" y="184.608" style="fill: #5b6470; stroke: #5b6470; stroke-width: 0.8"/>
       </g>
      </g>
      <g id="text_1">
-      <text style="font-size: 8px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: #5b6470" x="47.2825" y="198.425456" transform="rotate(-0 47.2825 198.425456)">Oct</text>
+      <text style="font-size: 8px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: #5b6470" x="47.2825" y="197.686125" transform="rotate(-0 47.2825 197.686125)">Oct</text>
      </g>
     </g>
     <g id="xtick_2">
      <g id="line2d_2">
       <g>
-       <use xlink:href="#m81ba357302" x="187.064318" y="185.347331" style="fill: #5b6470; stroke: #5b6470; stroke-width: 0.8"/>
+       <use xlink:href="#m81ba357302" x="177.833443" y="184.608" style="fill: #5b6470; stroke: #5b6470; stroke-width: 0.8"/>
       </g>
      </g>
      <g id="text_2">
-      <text style="font-size: 8px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: #5b6470" x="187.064318" y="198.425456" transform="rotate(-0 187.064318 198.425456)">Nov</text>
+      <text style="font-size: 8px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: #5b6470" x="177.833443" y="197.686125" transform="rotate(-0 177.833443 197.686125)">Nov</text>
      </g>
     </g>
     <g id="xtick_3">
      <g id="line2d_3">
       <g>
-       <use xlink:href="#m81ba357302" x="322.337045" y="185.347331" style="fill: #5b6470; stroke: #5b6470; stroke-width: 0.8"/>
+       <use xlink:href="#m81ba357302" x="304.173066" y="184.608" style="fill: #5b6470; stroke: #5b6470; stroke-width: 0.8"/>
       </g>
      </g>
      <g id="text_3">
-      <text style="font-size: 8px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: #5b6470" x="322.337045" y="198.425456" transform="rotate(-0 322.337045 198.425456)">Dec</text>
+      <text style="font-size: 8px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: #5b6470" x="304.173066" y="197.686125" transform="rotate(-0 304.173066 197.686125)">Dec</text>
      </g>
     </g>
     <g id="xtick_4">
      <g id="line2d_4">
       <g>
-       <use xlink:href="#m81ba357302" x="462.118864" y="185.347331" style="fill: #5b6470; stroke: #5b6470; stroke-width: 0.8"/>
+       <use xlink:href="#m81ba357302" x="434.724009" y="184.608" style="fill: #5b6470; stroke: #5b6470; stroke-width: 0.8"/>
       </g>
      </g>
      <g id="text_4">
-      <text style="font-size: 8px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: #5b6470" x="462.118864" y="198.425456" transform="rotate(-0 462.118864 198.425456)">2027</text>
+      <text style="font-size: 8px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: #5b6470" x="434.724009" y="197.686125" transform="rotate(-0 434.724009 197.686125)">2027</text>
      </g>
     </g>
    </g>
    <g id="matplotlib.axis_2">
     <g id="ytick_1">
      <g id="line2d_5">
-      <path d="M 47.2825 177.283331 
-L 493.6825 177.283331 
-" clip-path="url(#pb6d703842f)" style="fill: none; stroke: #d9dde3; stroke-width: 0.6; stroke-linecap: square"/>
+      <path d="M 47.2825 176.544 
+L 493.6825 176.544 
+" clip-path="url(#p187573ed01)" style="fill: none; stroke: #d9dde3; stroke-width: 0.6; stroke-linecap: square"/>
      </g>
      <g id="line2d_6">
       <defs>
@@ -275,428 +286,404 @@ L -3.5 0
 " style="stroke: #5b6470; stroke-width: 0.8"/>
       </defs>
       <g>
-       <use xlink:href="#m898c8d45ed" x="47.2825" y="177.283331" style="fill: #5b6470; stroke: #5b6470; stroke-width: 0.8"/>
+       <use xlink:href="#m898c8d45ed" x="47.2825" y="176.544" style="fill: #5b6470; stroke: #5b6470; stroke-width: 0.8"/>
       </g>
      </g>
      <g id="text_5">
-      <text style="font-size: 8px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: end; fill: #5b6470" x="40.2825" y="180.322706" transform="rotate(-0 40.2825 180.322706)">$0</text>
+      <text style="font-size: 8px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: end; fill: #5b6470" x="40.2825" y="179.583375" transform="rotate(-0 40.2825 179.583375)">$0</text>
      </g>
     </g>
     <g id="ytick_2">
      <g id="line2d_7">
-      <path d="M 47.2825 156.402837 
-L 493.6825 156.402837 
-" clip-path="url(#pb6d703842f)" style="fill: none; stroke: #d9dde3; stroke-width: 0.6; stroke-linecap: square"/>
+      <path d="M 47.2825 149.617246 
+L 493.6825 149.617246 
+" clip-path="url(#p187573ed01)" style="fill: none; stroke: #d9dde3; stroke-width: 0.6; stroke-linecap: square"/>
      </g>
      <g id="line2d_8">
       <g>
-       <use xlink:href="#m898c8d45ed" x="47.2825" y="156.402837" style="fill: #5b6470; stroke: #5b6470; stroke-width: 0.8"/>
+       <use xlink:href="#m898c8d45ed" x="47.2825" y="149.617246" style="fill: #5b6470; stroke: #5b6470; stroke-width: 0.8"/>
       </g>
      </g>
      <g id="text_6">
-      <text style="font-size: 8px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: end; fill: #5b6470" x="40.2825" y="159.442212" transform="rotate(-0 40.2825 159.442212)">$2,000</text>
+      <text style="font-size: 8px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: end; fill: #5b6470" x="40.2825" y="152.656621" transform="rotate(-0 40.2825 152.656621)">$5,000</text>
      </g>
     </g>
     <g id="ytick_3">
      <g id="line2d_9">
-      <path d="M 47.2825 135.522342 
-L 493.6825 135.522342 
-" clip-path="url(#pb6d703842f)" style="fill: none; stroke: #d9dde3; stroke-width: 0.6; stroke-linecap: square"/>
+      <path d="M 47.2825 122.690492 
+L 493.6825 122.690492 
+" clip-path="url(#p187573ed01)" style="fill: none; stroke: #d9dde3; stroke-width: 0.6; stroke-linecap: square"/>
      </g>
      <g id="line2d_10">
       <g>
-       <use xlink:href="#m898c8d45ed" x="47.2825" y="135.522342" style="fill: #5b6470; stroke: #5b6470; stroke-width: 0.8"/>
+       <use xlink:href="#m898c8d45ed" x="47.2825" y="122.690492" style="fill: #5b6470; stroke: #5b6470; stroke-width: 0.8"/>
       </g>
      </g>
      <g id="text_7">
-      <text style="font-size: 8px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: end; fill: #5b6470" x="40.2825" y="138.561717" transform="rotate(-0 40.2825 138.561717)">$4,000</text>
+      <text style="font-size: 8px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: end; fill: #5b6470" x="40.2825" y="125.729867" transform="rotate(-0 40.2825 125.729867)">$10,000</text>
      </g>
     </g>
     <g id="ytick_4">
      <g id="line2d_11">
-      <path d="M 47.2825 114.641848 
-L 493.6825 114.641848 
-" clip-path="url(#pb6d703842f)" style="fill: none; stroke: #d9dde3; stroke-width: 0.6; stroke-linecap: square"/>
+      <path d="M 47.2825 95.763739 
+L 493.6825 95.763739 
+" clip-path="url(#p187573ed01)" style="fill: none; stroke: #d9dde3; stroke-width: 0.6; stroke-linecap: square"/>
      </g>
      <g id="line2d_12">
       <g>
-       <use xlink:href="#m898c8d45ed" x="47.2825" y="114.641848" style="fill: #5b6470; stroke: #5b6470; stroke-width: 0.8"/>
+       <use xlink:href="#m898c8d45ed" x="47.2825" y="95.763739" style="fill: #5b6470; stroke: #5b6470; stroke-width: 0.8"/>
       </g>
      </g>
      <g id="text_8">
-      <text style="font-size: 8px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: end; fill: #5b6470" x="40.2825" y="117.681223" transform="rotate(-0 40.2825 117.681223)">$6,000</text>
+      <text style="font-size: 8px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: end; fill: #5b6470" x="40.2825" y="98.803114" transform="rotate(-0 40.2825 98.803114)">$15,000</text>
      </g>
     </g>
     <g id="ytick_5">
      <g id="line2d_13">
-      <path d="M 47.2825 93.761353 
-L 493.6825 93.761353 
-" clip-path="url(#pb6d703842f)" style="fill: none; stroke: #d9dde3; stroke-width: 0.6; stroke-linecap: square"/>
+      <path d="M 47.2825 68.836985 
+L 493.6825 68.836985 
+" clip-path="url(#p187573ed01)" style="fill: none; stroke: #d9dde3; stroke-width: 0.6; stroke-linecap: square"/>
      </g>
      <g id="line2d_14">
       <g>
-       <use xlink:href="#m898c8d45ed" x="47.2825" y="93.761353" style="fill: #5b6470; stroke: #5b6470; stroke-width: 0.8"/>
+       <use xlink:href="#m898c8d45ed" x="47.2825" y="68.836985" style="fill: #5b6470; stroke: #5b6470; stroke-width: 0.8"/>
       </g>
      </g>
      <g id="text_9">
-      <text style="font-size: 8px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: end; fill: #5b6470" x="40.2825" y="96.800728" transform="rotate(-0 40.2825 96.800728)">$8,000</text>
+      <text style="font-size: 8px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: end; fill: #5b6470" x="40.2825" y="71.87636" transform="rotate(-0 40.2825 71.87636)">$20,000</text>
      </g>
     </g>
     <g id="ytick_6">
      <g id="line2d_15">
-      <path d="M 47.2825 72.880859 
-L 493.6825 72.880859 
-" clip-path="url(#pb6d703842f)" style="fill: none; stroke: #d9dde3; stroke-width: 0.6; stroke-linecap: square"/>
+      <path d="M 47.2825 41.910231 
+L 493.6825 41.910231 
+" clip-path="url(#p187573ed01)" style="fill: none; stroke: #d9dde3; stroke-width: 0.6; stroke-linecap: square"/>
      </g>
      <g id="line2d_16">
       <g>
-       <use xlink:href="#m898c8d45ed" x="47.2825" y="72.880859" style="fill: #5b6470; stroke: #5b6470; stroke-width: 0.8"/>
+       <use xlink:href="#m898c8d45ed" x="47.2825" y="41.910231" style="fill: #5b6470; stroke: #5b6470; stroke-width: 0.8"/>
       </g>
      </g>
      <g id="text_10">
-      <text style="font-size: 8px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: end; fill: #5b6470" x="40.2825" y="75.920234" transform="rotate(-0 40.2825 75.920234)">$10,000</text>
+      <text style="font-size: 8px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: end; fill: #5b6470" x="40.2825" y="44.949606" transform="rotate(-0 40.2825 44.949606)">$25,000</text>
      </g>
     </g>
     <g id="ytick_7">
      <g id="line2d_17">
-      <path d="M 47.2825 52.000364 
-L 493.6825 52.000364 
-" clip-path="url(#pb6d703842f)" style="fill: none; stroke: #d9dde3; stroke-width: 0.6; stroke-linecap: square"/>
+      <path d="M 47.2825 14.983477 
+L 493.6825 14.983477 
+" clip-path="url(#p187573ed01)" style="fill: none; stroke: #d9dde3; stroke-width: 0.6; stroke-linecap: square"/>
      </g>
      <g id="line2d_18">
       <g>
-       <use xlink:href="#m898c8d45ed" x="47.2825" y="52.000364" style="fill: #5b6470; stroke: #5b6470; stroke-width: 0.8"/>
+       <use xlink:href="#m898c8d45ed" x="47.2825" y="14.983477" style="fill: #5b6470; stroke: #5b6470; stroke-width: 0.8"/>
       </g>
      </g>
      <g id="text_11">
-      <text style="font-size: 8px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: end; fill: #5b6470" x="40.2825" y="55.039739" transform="rotate(-0 40.2825 55.039739)">$12,000</text>
-     </g>
-    </g>
-    <g id="ytick_8">
-     <g id="line2d_19">
-      <path d="M 47.2825 31.11987 
-L 493.6825 31.11987 
-" clip-path="url(#pb6d703842f)" style="fill: none; stroke: #d9dde3; stroke-width: 0.6; stroke-linecap: square"/>
-     </g>
-     <g id="line2d_20">
-      <g>
-       <use xlink:href="#m898c8d45ed" x="47.2825" y="31.11987" style="fill: #5b6470; stroke: #5b6470; stroke-width: 0.8"/>
-      </g>
-     </g>
-     <g id="text_12">
-      <text style="font-size: 8px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: end; fill: #5b6470" x="40.2825" y="34.159245" transform="rotate(-0 40.2825 34.159245)">$14,000</text>
-     </g>
-    </g>
-    <g id="ytick_9">
-     <g id="line2d_21">
-      <path d="M 47.2825 10.239375 
-L 493.6825 10.239375 
-" clip-path="url(#pb6d703842f)" style="fill: none; stroke: #d9dde3; stroke-width: 0.6; stroke-linecap: square"/>
-     </g>
-     <g id="line2d_22">
-      <g>
-       <use xlink:href="#m898c8d45ed" x="47.2825" y="10.239375" style="fill: #5b6470; stroke: #5b6470; stroke-width: 0.8"/>
-      </g>
-     </g>
-     <g id="text_13">
-      <text style="font-size: 8px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: end; fill: #5b6470" x="40.2825" y="13.27875" transform="rotate(-0 40.2825 13.27875)">$16,000</text>
+      <text style="font-size: 8px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: end; fill: #5b6470" x="40.2825" y="18.022852" transform="rotate(-0 40.2825 18.022852)">$30,000</text>
      </g>
     </g>
    </g>
    <g id="FillBetweenPolyCollection_1">
     <defs>
-     <path id="mc148130095" d="M 47.2825 -30.264 
+     <path id="m8d635bf1eb" d="M 47.2825 -30.264 
 L 47.2825 -30.264 
 L 47.2825 -30.264 
-L 47.2825 -39.56626 
-L 51.791591 -39.56626 
-L 51.791591 -36.956198 
-L 65.318864 -36.956198 
-L 65.318864 -37.582613 
-L 74.337045 -37.582613 
-L 74.337045 -38.835443 
-L 101.391591 -38.835443 
-L 101.391591 -38.861544 
-L 105.900682 -38.861544 
-L 105.900682 -34.561415 
-L 110.409773 -34.561415 
-L 110.409773 -34.538028 
-L 114.918864 -34.538028 
-L 114.918864 -39.818705 
-L 128.446136 -39.818705 
-L 128.446136 -56.685029 
-L 132.955227 -56.685029 
-L 132.955227 -57.937859 
-L 137.464318 -57.937859 
-L 137.464318 -59.320461 
-L 141.973409 -59.320461 
-L 141.973409 -62.209904 
-L 146.4825 -62.209904 
-L 146.4825 -64.867573 
-L 160.009773 -64.867573 
-L 160.009773 -71.21065 
-L 164.518864 -71.21065 
-L 164.518864 -64.725899 
-L 173.537045 -64.725899 
-L 173.537045 -30.264 
-L 178.046136 -30.264 
-L 178.046136 -48.862361 
-L 191.573409 -48.862361 
-L 191.573409 -32.450292 
-L 200.591591 -32.450292 
-L 200.591591 -34.75268 
-L 205.100682 -34.75268 
-L 205.100682 -44.653793 
-L 209.609773 -44.653793 
-L 209.609773 -66.181896 
-L 223.137045 -66.181896 
-L 223.137045 -67.030375 
-L 227.646136 -67.030375 
-L 227.646136 -68.851467 
-L 236.664318 -68.851467 
-L 236.664318 -77.006344 
-L 241.173409 -77.006344 
-L 241.173409 -81.679086 
-L 254.700682 -81.679086 
-L 254.700682 -93.187161 
-L 259.209773 -93.187161 
-L 259.209773 -102.6549 
-L 263.718864 -102.6549 
-L 263.718864 -119.013201 
-L 268.227955 -119.013201 
-L 268.227955 -126.2959 
-L 272.737045 -126.2959 
-L 272.737045 -130.046872 
-L 286.264318 -130.046872 
-L 286.264318 -143.352236 
-L 290.773409 -143.352236 
-L 290.773409 -148.811859 
-L 295.2825 -148.811859 
-L 295.2825 -152.372297 
-L 304.300682 -152.372297 
-L 304.300682 -158.631851 
-L 317.827955 -158.631851 
-L 317.827955 -170.316472 
-L 322.337045 -170.316472 
-L 322.337045 -176.562872 
-L 326.846136 -176.562872 
-L 326.846136 -191.544 
-L 335.864318 -191.544 
-L 335.864318 -191.544 
-L 335.864318 -30.264 
-L 335.864318 -30.264 
-L 335.864318 -30.264 
-L 326.846136 -30.264 
-L 326.846136 -30.264 
-L 322.337045 -30.264 
-L 322.337045 -30.264 
-L 317.827955 -30.264 
-L 317.827955 -30.264 
-L 304.300682 -30.264 
-L 304.300682 -30.264 
-L 295.2825 -30.264 
-L 295.2825 -30.264 
-L 290.773409 -30.264 
-L 290.773409 -30.264 
-L 286.264318 -30.264 
-L 286.264318 -30.264 
-L 272.737045 -30.264 
-L 272.737045 -30.264 
-L 268.227955 -30.264 
-L 268.227955 -30.264 
-L 263.718864 -30.264 
-L 263.718864 -30.264 
-L 259.209773 -30.264 
-L 259.209773 -30.264 
-L 254.700682 -30.264 
-L 254.700682 -30.264 
-L 241.173409 -30.264 
-L 241.173409 -30.264 
-L 236.664318 -30.264 
-L 236.664318 -30.264 
-L 227.646136 -30.264 
-L 227.646136 -30.264 
-L 223.137045 -30.264 
-L 223.137045 -30.264 
-L 209.609773 -30.264 
-L 209.609773 -30.264 
-L 205.100682 -30.264 
-L 205.100682 -30.264 
-L 200.591591 -30.264 
-L 200.591591 -30.264 
-L 191.573409 -30.264 
-L 191.573409 -30.264 
-L 178.046136 -30.264 
-L 178.046136 -30.264 
-L 173.537045 -30.264 
-L 173.537045 -30.264 
-L 164.518864 -30.264 
-L 164.518864 -30.264 
-L 160.009773 -30.264 
-L 160.009773 -30.264 
-L 146.4825 -30.264 
-L 146.4825 -30.264 
-L 141.973409 -30.264 
-L 141.973409 -30.264 
-L 137.464318 -30.264 
-L 137.464318 -30.264 
-L 132.955227 -30.264 
-L 132.955227 -30.264 
-L 128.446136 -30.264 
-L 128.446136 -30.264 
-L 114.918864 -30.264 
-L 114.918864 -30.264 
-L 110.409773 -30.264 
-L 110.409773 -30.264 
-L 105.900682 -30.264 
-L 105.900682 -30.264 
-L 101.391591 -30.264 
-L 101.391591 -30.264 
-L 74.337045 -30.264 
-L 74.337045 -30.264 
-L 65.318864 -30.264 
-L 65.318864 -30.264 
-L 51.791591 -30.264 
-L 51.791591 -30.264 
+L 47.2825 -35.062348 
+L 51.493821 -35.062348 
+L 51.493821 -33.71601 
+L 64.127783 -33.71601 
+L 64.127783 -34.039131 
+L 72.550425 -34.039131 
+L 72.550425 -34.685373 
+L 97.818349 -34.685373 
+L 97.818349 -34.698836 
+L 102.02967 -34.698836 
+L 102.02967 -32.480718 
+L 106.240991 -32.480718 
+L 106.240991 -32.468655 
+L 110.452311 -32.468655 
+L 110.452311 -35.192565 
+L 123.086274 -35.192565 
+L 123.086274 -43.892653 
+L 127.297594 -43.892653 
+L 127.297594 -44.538895 
+L 131.508915 -44.538895 
+L 131.508915 -45.252077 
+L 135.720236 -45.252077 
+L 135.720236 -46.742527 
+L 139.931557 -46.742527 
+L 139.931557 -48.113422 
+L 152.565519 -48.113422 
+L 152.565519 -51.385346 
+L 156.77684 -51.385346 
+L 156.77684 -48.040343 
+L 165.199481 -48.040343 
+L 165.199481 -30.264 
+L 169.410802 -30.264 
+L 169.410802 -39.857518 
+L 182.044764 -39.857518 
+L 182.044764 -31.391746 
+L 190.467406 -31.391746 
+L 190.467406 -32.579378 
+L 194.678726 -32.579378 
+L 194.678726 -37.686629 
+L 198.890047 -37.686629 
+L 198.890047 -48.791384 
+L 211.524009 -48.791384 
+L 211.524009 -49.229051 
+L 215.73533 -49.229051 
+L 215.73533 -50.168418 
+L 224.157972 -50.168418 
+L 224.157972 -54.374915 
+L 228.369292 -54.374915 
+L 228.369292 -56.785237 
+L 241.003255 -56.785237 
+L 241.003255 -62.721401 
+L 245.214575 -62.721401 
+L 245.214575 -67.605107 
+L 249.425896 -67.605107 
+L 249.425896 -76.043144 
+L 253.637217 -76.043144 
+L 253.637217 -79.799749 
+L 257.848538 -79.799749 
+L 257.848538 -81.734598 
+L 270.4825 -81.734598 
+L 270.4825 -88.59785 
+L 274.693821 -88.59785 
+L 274.693821 -91.414066 
+L 278.905142 -91.414066 
+L 278.905142 -93.250632 
+L 287.327783 -93.250632 
+L 287.327783 -96.479473 
+L 299.961745 -96.479473 
+L 299.961745 -102.506703 
+L 304.173066 -102.506703 
+L 304.173066 -105.728759 
+L 308.384387 -105.728759 
+L 308.384387 -113.456414 
+L 325.22967 -113.456414 
+L 325.22967 -113.456414 
+L 325.22967 -30.264 
+L 325.22967 -30.264 
+L 325.22967 -30.264 
+L 308.384387 -30.264 
+L 308.384387 -30.264 
+L 304.173066 -30.264 
+L 304.173066 -30.264 
+L 299.961745 -30.264 
+L 299.961745 -30.264 
+L 287.327783 -30.264 
+L 287.327783 -30.264 
+L 278.905142 -30.264 
+L 278.905142 -30.264 
+L 274.693821 -30.264 
+L 274.693821 -30.264 
+L 270.4825 -30.264 
+L 270.4825 -30.264 
+L 257.848538 -30.264 
+L 257.848538 -30.264 
+L 253.637217 -30.264 
+L 253.637217 -30.264 
+L 249.425896 -30.264 
+L 249.425896 -30.264 
+L 245.214575 -30.264 
+L 245.214575 -30.264 
+L 241.003255 -30.264 
+L 241.003255 -30.264 
+L 228.369292 -30.264 
+L 228.369292 -30.264 
+L 224.157972 -30.264 
+L 224.157972 -30.264 
+L 215.73533 -30.264 
+L 215.73533 -30.264 
+L 211.524009 -30.264 
+L 211.524009 -30.264 
+L 198.890047 -30.264 
+L 198.890047 -30.264 
+L 194.678726 -30.264 
+L 194.678726 -30.264 
+L 190.467406 -30.264 
+L 190.467406 -30.264 
+L 182.044764 -30.264 
+L 182.044764 -30.264 
+L 169.410802 -30.264 
+L 169.410802 -30.264 
+L 165.199481 -30.264 
+L 165.199481 -30.264 
+L 156.77684 -30.264 
+L 156.77684 -30.264 
+L 152.565519 -30.264 
+L 152.565519 -30.264 
+L 139.931557 -30.264 
+L 139.931557 -30.264 
+L 135.720236 -30.264 
+L 135.720236 -30.264 
+L 131.508915 -30.264 
+L 131.508915 -30.264 
+L 127.297594 -30.264 
+L 127.297594 -30.264 
+L 123.086274 -30.264 
+L 123.086274 -30.264 
+L 110.452311 -30.264 
+L 110.452311 -30.264 
+L 106.240991 -30.264 
+L 106.240991 -30.264 
+L 102.02967 -30.264 
+L 102.02967 -30.264 
+L 97.818349 -30.264 
+L 97.818349 -30.264 
+L 72.550425 -30.264 
+L 72.550425 -30.264 
+L 64.127783 -30.264 
+L 64.127783 -30.264 
+L 51.493821 -30.264 
+L 51.493821 -30.264 
 L 47.2825 -30.264 
 L 47.2825 -30.264 
 L 47.2825 -30.264 
 z
 " style="stroke: #1f4e8c; stroke-opacity: 0.08"/>
     </defs>
-    <g clip-path="url(#pb6d703842f)">
-     <use xlink:href="#mc148130095" x="0" y="207.547331" style="fill: #1f4e8c; fill-opacity: 0.08; stroke: #1f4e8c; stroke-opacity: 0.08"/>
+    <g clip-path="url(#p187573ed01)">
+     <use xlink:href="#m8d635bf1eb" x="0" y="206.808" style="fill: #1f4e8c; fill-opacity: 0.08; stroke: #1f4e8c; stroke-opacity: 0.08"/>
     </g>
    </g>
-   <g id="line2d_23">
-    <path d="M 47.2825 177.283331 
-L 47.2825 177.283331 
-L 47.2825 167.981071 
-L 51.791591 167.981071 
-L 51.791591 170.591133 
-L 65.318864 170.591133 
-L 65.318864 169.964718 
-L 74.337045 169.964718 
-L 74.337045 168.711888 
-L 101.391591 168.711888 
-L 101.391591 168.685787 
-L 105.900682 168.685787 
-L 105.900682 172.985917 
-L 110.409773 172.985917 
-L 110.409773 173.009303 
-L 114.918864 173.009303 
-L 114.918864 167.728626 
-L 128.446136 167.728626 
-L 128.446136 150.862302 
-L 132.955227 150.862302 
-L 132.955227 149.609472 
-L 137.464318 149.609472 
-L 137.464318 148.22687 
-L 141.973409 148.22687 
-L 141.973409 145.337427 
-L 146.4825 145.337427 
-L 146.4825 142.679758 
-L 160.009773 142.679758 
-L 160.009773 136.336681 
-L 164.518864 136.336681 
-L 164.518864 142.821432 
-L 173.537045 142.821432 
-L 173.537045 177.283331 
-L 178.046136 177.283331 
-L 178.046136 158.68497 
-L 191.573409 158.68497 
-L 191.573409 175.097039 
-L 200.591591 175.097039 
-L 200.591591 172.794651 
-L 205.100682 172.794651 
-L 205.100682 162.893538 
-L 209.609773 162.893538 
-L 209.609773 141.365435 
-L 223.137045 141.365435 
-L 223.137045 140.516956 
-L 227.646136 140.516956 
-L 227.646136 138.695864 
-L 236.664318 138.695864 
-L 236.664318 130.540987 
-L 241.173409 130.540987 
-L 241.173409 125.868245 
-L 254.700682 125.868245 
-L 254.700682 114.36017 
-L 259.209773 114.36017 
-L 259.209773 104.892431 
-L 263.718864 104.892431 
-L 263.718864 88.53413 
-L 268.227955 88.53413 
-L 268.227955 81.251431 
-L 272.737045 81.251431 
-L 272.737045 77.500459 
-L 286.264318 77.500459 
-L 286.264318 64.195095 
-L 290.773409 64.195095 
-L 290.773409 58.735472 
-L 295.2825 58.735472 
-L 295.2825 55.175034 
-L 304.300682 55.175034 
-L 304.300682 48.91548 
-L 317.827955 48.91548 
-L 317.827955 37.230859 
-L 322.337045 37.230859 
-L 322.337045 30.98446 
-L 326.846136 30.98446 
-L 326.846136 16.003331 
-L 335.864318 16.003331 
-L 335.864318 16.003331 
-" clip-path="url(#pb6d703842f)" style="fill: none; stroke: #1f4e8c; stroke-width: 1.8; stroke-linecap: square"/>
+   <g id="line2d_19">
+    <path d="M 47.2825 176.544 
+L 47.2825 176.544 
+L 47.2825 171.745652 
+L 51.493821 171.745652 
+L 51.493821 173.09199 
+L 64.127783 173.09199 
+L 64.127783 172.768869 
+L 72.550425 172.768869 
+L 72.550425 172.122627 
+L 97.818349 172.122627 
+L 97.818349 172.109164 
+L 102.02967 172.109164 
+L 102.02967 174.327282 
+L 106.240991 174.327282 
+L 106.240991 174.339345 
+L 110.452311 174.339345 
+L 110.452311 171.615435 
+L 123.086274 171.615435 
+L 123.086274 162.915347 
+L 127.297594 162.915347 
+L 127.297594 162.269105 
+L 131.508915 162.269105 
+L 131.508915 161.555923 
+L 135.720236 161.555923 
+L 135.720236 160.065473 
+L 139.931557 160.065473 
+L 139.931557 158.694578 
+L 152.565519 158.694578 
+L 152.565519 155.422654 
+L 156.77684 155.422654 
+L 156.77684 158.767657 
+L 165.199481 158.767657 
+L 165.199481 176.544 
+L 169.410802 176.544 
+L 169.410802 166.950482 
+L 182.044764 166.950482 
+L 182.044764 175.416254 
+L 190.467406 175.416254 
+L 190.467406 174.228622 
+L 194.678726 174.228622 
+L 194.678726 169.121371 
+L 198.890047 169.121371 
+L 198.890047 158.016616 
+L 211.524009 158.016616 
+L 211.524009 157.578949 
+L 215.73533 157.578949 
+L 215.73533 156.639582 
+L 224.157972 156.639582 
+L 224.157972 152.433085 
+L 228.369292 152.433085 
+L 228.369292 150.022763 
+L 241.003255 150.022763 
+L 241.003255 144.086599 
+L 245.214575 144.086599 
+L 245.214575 139.202893 
+L 249.425896 139.202893 
+L 249.425896 130.764856 
+L 253.637217 130.764856 
+L 253.637217 127.008251 
+L 257.848538 127.008251 
+L 257.848538 125.073402 
+L 270.4825 125.073402 
+L 270.4825 118.21015 
+L 274.693821 118.21015 
+L 274.693821 115.393934 
+L 278.905142 115.393934 
+L 278.905142 113.557368 
+L 287.327783 113.557368 
+L 287.327783 110.328527 
+L 299.961745 110.328527 
+L 299.961745 104.301297 
+L 304.173066 104.301297 
+L 304.173066 101.079241 
+L 308.384387 101.079241 
+L 308.384387 93.351586 
+L 325.22967 93.351586 
+L 325.22967 93.351586 
+" clip-path="url(#p187573ed01)" style="fill: none; stroke: #1f4e8c; stroke-width: 1.8; stroke-linecap: square"/>
    </g>
-   <g id="line2d_24">
-    <path d="M 335.864318 16.003331 
-L 335.864318 16.003331 
-L 335.864318 16.003331 
-L 462.118864 16.003331 
-L 462.118864 16.003331 
-L 493.6825 16.003331 
-L 493.6825 16.003331 
-" clip-path="url(#pb6d703842f)" style="fill: none; stroke-dasharray: 6.4,4.8; stroke-dashoffset: 0; stroke: #1f4e8c; stroke-width: 1.6"/>
+   <g id="line2d_20">
+    <path d="M 325.22967 93.351586 
+L 325.22967 93.351586 
+L 325.22967 93.351586 
+L 346.286274 93.351586 
+L 346.286274 39.498078 
+L 434.724009 39.498078 
+L 434.724009 39.498078 
+L 447.357972 39.498078 
+L 447.357972 15.264 
+L 464.203255 15.264 
+L 464.203255 19.033746 
+L 493.6825 19.033746 
+L 493.6825 19.033746 
+" clip-path="url(#p187573ed01)" style="fill: none; stroke-dasharray: 6.4,4.8; stroke-dashoffset: 0; stroke: #1f4e8c; stroke-width: 1.6"/>
    </g>
    <g id="patch_3">
-    <path d="M 47.2825 185.347331 
-L 47.2825 7.939331 
+    <path d="M 47.2825 184.608 
+L 47.2825 7.2 
 " style="fill: none; stroke: #d9dde3; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
    </g>
    <g id="patch_4">
-    <path d="M 47.2825 185.347331 
-L 493.6825 185.347331 
+    <path d="M 47.2825 184.608 
+L 493.6825 184.608 
 " style="fill: none; stroke: #d9dde3; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
    </g>
    <g id="legend_1">
-    <g id="line2d_25">
-     <path d="M 54.4825 18.418081 
-L 62.4825 18.418081 
-L 62.4825 18.418081 
-L 70.4825 18.418081 
-L 70.4825 18.418081 
+    <g id="line2d_21">
+     <path d="M 54.4825 17.67875 
+L 62.4825 17.67875 
+L 62.4825 17.67875 
+L 70.4825 17.67875 
+L 70.4825 17.67875 
 " style="fill: none; stroke: #1f4e8c; stroke-width: 1.8; stroke-linecap: square"/>
     </g>
-    <g id="text_14">
-     <text style="font-size: 8px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: start" x="76.8825" y="21.218081" transform="rotate(-0 76.8825 21.218081)">Bank balance</text>
+    <g id="text_12">
+     <text style="font-size: 8px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: start" x="76.8825" y="20.47875" transform="rotate(-0 76.8825 20.47875)">Bank balance</text>
     </g>
-    <g id="line2d_26">
-     <path d="M 54.4825 30.418706 
-L 62.4825 30.418706 
-L 62.4825 30.418706 
-L 70.4825 30.418706 
-L 70.4825 30.418706 
+    <g id="line2d_22">
+     <path d="M 54.4825 29.679375 
+L 62.4825 29.679375 
+L 62.4825 29.679375 
+L 70.4825 29.679375 
+L 70.4825 29.679375 
 " style="fill: none; stroke-dasharray: 6.4,4.8; stroke-dashoffset: 0; stroke: #1f4e8c; stroke-width: 1.6"/>
     </g>
-    <g id="text_15">
-     <text style="font-size: 8px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: start" x="76.8825" y="33.218706" transform="rotate(-0 76.8825 33.218706)">Projected with planned items</text>
+    <g id="text_13">
+     <text style="font-size: 8px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: start" x="76.8825" y="32.479375" transform="rotate(-0 76.8825 32.479375)">Projected with planned items</text>
     </g>
    </g>
   </g>
  </g>
  <defs>
-  <clipPath id="pb6d703842f">
-   <rect x="47.2825" y="7.939331" width="446.4" height="177.408"/>
+  <clipPath id="p187573ed01">
+   <rect x="47.2825" y="7.2" width="446.4" height="177.408"/>
   </clipPath>
  </defs>
 </svg>
@@ -705,7 +692,7 @@ L 70.4825 30.418706
 </section>
 
 
-<div class="rpt-period" id="rpt-period" data-end="2026-12-04" role="group" aria-label="Period for the category totals" hidden>
+<div class="rpt-period" id="rpt-period" data-end="2026-12-06" role="group" aria-label="Period for the category totals" hidden>
   <span class="rpt-period-label">Show</span>
   <button type="button" class="rpt-filter" data-days="7" aria-pressed="false">Last 7 days</button>
   <button type="button" class="rpt-filter" data-days="10" aria-pressed="false">Last 10 days</button>
@@ -726,8 +713,62 @@ L 70.4825 30.418706
   
   <details class="rpt-cat">
     <summary>
+      <span class="rpt-cat-name">Straight Donations</span>
+      <span class="rpt-cat-bar hide-sm"><span class="rpt-bar-track"><span class="rpt-bar income" style="width: 7%"></span><span class="rpt-bar income planned" style="width: 93%"></span></span></span>
+      <span class="rpt-cat-total"><span class="rpt-cat-posted">$571.85</span><span class="rpt-muted small rpt-cat-planned">+ $8,050.00 expected</span></span>
+    </summary>
+    
+    <table>
+      <thead><tr><th>Date</th><th>Payment</th><th class="num">Amount</th></tr></thead>
+      <tbody>
+      
+        <tr data-date="2026-11-12" data-shown="98.00"><td class="nowrap">Nov 12, 2026</td><td>Venmo</td><td class="num">$98.00</td></tr>
+      
+        <tr data-date="2026-11-09" data-shown="2.25"><td class="nowrap">Nov 9, 2026</td><td>Zelle</td><td class="num">$2.25</td></tr>
+      
+        <tr data-date="2026-11-04" data-shown="196.10"><td class="nowrap">Nov 4, 2026</td><td>Venmo</td><td class="num">$196.10</td></tr>
+      
+        <tr data-date="2026-10-19" data-shown="98.00"><td class="nowrap">Oct 19, 2026</td><td>Venmo</td><td class="num">$98.00</td></tr>
+      
+        <tr data-date="2026-10-16" data-shown="100.00"><td class="nowrap">Oct 16, 2026</td><td>Bank transfer</td><td class="num">$100.00</td></tr>
+      
+        <tr data-date="2026-10-15" data-shown="75.00"><td class="nowrap">Oct 15, 2026</td><td>Zelle</td><td class="num">$75.00</td></tr>
+      
+        <tr data-date="2026-10-13" data-shown="1.50"><td class="nowrap">Oct 13, 2026</td><td>Zelle</td><td class="num">$1.50</td></tr>
+      
+        <tr data-date="2026-10-13" data-shown="1.00"><td class="nowrap">Oct 13, 2026</td><td>Zelle</td><td class="num">$1.00</td></tr>
+      
+      </tbody>
+    </table>
+    <p class="rpt-cat-link"><a href="transactions/#cat=in-straight-donations">See Straight Donations on the Transactions page</a></p>
+    
+  </details>
+  
+  <details class="rpt-cat">
+    <summary>
+      <span class="rpt-cat-name">Fundraiser Buy Out</span>
+      <span class="rpt-cat-bar hide-sm"><span class="rpt-bar-track"><span class="rpt-bar income" style="width: 17%"></span><span class="rpt-bar income planned" style="width: 75%"></span></span></span>
+      <span class="rpt-cat-total"><span class="rpt-cat-posted">$1,500.00</span><span class="rpt-muted small rpt-cat-planned">+ $6,450.00 expected</span></span>
+    </summary>
+    
+    <table>
+      <thead><tr><th>Date</th><th>Payment</th><th class="num">Amount</th></tr></thead>
+      <tbody>
+      
+        <tr data-date="2026-11-23" data-shown="500.00"><td class="nowrap">Nov 23, 2026</td><td>Zelle</td><td class="num">$500.00</td></tr>
+      
+        <tr data-date="2026-11-18" data-shown="1000.00"><td class="nowrap">Nov 18, 2026</td><td>Zelle</td><td class="num">$1,000.00</td></tr>
+      
+      </tbody>
+    </table>
+    <p class="rpt-cat-link"><a href="transactions/#cat=in-fundraiser-buy-out">See Fundraiser Buy Out on the Transactions page</a></p>
+    
+  </details>
+  
+  <details class="rpt-cat">
+    <summary>
       <span class="rpt-cat-name">Got My Back T-Shirt</span>
-      <span class="rpt-cat-bar hide-sm"><span class="rpt-bar-track"><span class="rpt-bar income" style="width: 100%"></span></span></span>
+      <span class="rpt-cat-bar hide-sm"><span class="rpt-bar-track"><span class="rpt-bar income" style="width: 90%"></span></span></span>
       <span class="rpt-cat-total"><span class="rpt-cat-posted">$7,726.11</span></span>
     </summary>
     
@@ -962,7 +1003,7 @@ L 70.4825 30.418706
   <details class="rpt-cat">
     <summary>
       <span class="rpt-cat-name">Snack Shack</span>
-      <span class="rpt-cat-bar hide-sm"><span class="rpt-bar-track"><span class="rpt-bar income" style="width: 32%"></span></span></span>
+      <span class="rpt-cat-bar hide-sm"><span class="rpt-bar-track"><span class="rpt-bar income" style="width: 29%"></span></span></span>
       <span class="rpt-cat-total"><span class="rpt-cat-posted">$2,493.89</span></span>
     </summary>
     
@@ -1261,7 +1302,7 @@ L 70.4825 30.418706
   <details class="rpt-cat">
     <summary>
       <span class="rpt-cat-name">Extra Skaters at Practice</span>
-      <span class="rpt-cat-bar hide-sm"><span class="rpt-bar-track"><span class="rpt-bar income" style="width: 29%"></span></span></span>
+      <span class="rpt-cat-bar hide-sm"><span class="rpt-bar-track"><span class="rpt-bar income" style="width: 26%"></span></span></span>
       <span class="rpt-cat-total"><span class="rpt-cat-posted">$2,213.80</span></span>
     </summary>
     
@@ -1334,7 +1375,7 @@ L 70.4825 30.418706
   <details class="rpt-cat">
     <summary>
       <span class="rpt-cat-name">Popcorn</span>
-      <span class="rpt-cat-bar hide-sm"><span class="rpt-bar-track"><span class="rpt-bar income" style="width: 25%"></span></span></span>
+      <span class="rpt-cat-bar hide-sm"><span class="rpt-bar-track"><span class="rpt-bar income" style="width: 23%"></span></span></span>
       <span class="rpt-cat-total"><span class="rpt-cat-posted">$1,960.00</span></span>
     </summary>
     
@@ -1352,98 +1393,8 @@ L 70.4825 30.418706
   
   <details class="rpt-cat">
     <summary>
-      <span class="rpt-cat-name">Fundraiser Buy Out</span>
-      <span class="rpt-cat-bar hide-sm"><span class="rpt-bar-track"><span class="rpt-bar income" style="width: 19%"></span></span></span>
-      <span class="rpt-cat-total"><span class="rpt-cat-posted">$1,500.00</span></span>
-    </summary>
-    
-    <table>
-      <thead><tr><th>Date</th><th>Payment</th><th class="num">Amount</th></tr></thead>
-      <tbody>
-      
-        <tr data-date="2026-11-23" data-shown="500.00"><td class="nowrap">Nov 23, 2026</td><td>Zelle</td><td class="num">$500.00</td></tr>
-      
-        <tr data-date="2026-11-18" data-shown="1000.00"><td class="nowrap">Nov 18, 2026</td><td>Zelle</td><td class="num">$1,000.00</td></tr>
-      
-      </tbody>
-    </table>
-    <p class="rpt-cat-link"><a href="transactions/#cat=in-fundraiser-buy-out">See Fundraiser Buy Out on the Transactions page</a></p>
-    
-  </details>
-  
-  <details class="rpt-cat">
-    <summary>
-      <span class="rpt-cat-name">50/50 Raffle</span>
-      <span class="rpt-cat-bar hide-sm"><span class="rpt-bar-track"><span class="rpt-bar income" style="width: 18%"></span></span></span>
-      <span class="rpt-cat-total"><span class="rpt-cat-posted">$1,364.04</span></span>
-    </summary>
-    
-    <table>
-      <thead><tr><th>Date</th><th>Payment</th><th class="num">Amount</th></tr></thead>
-      <tbody>
-      
-        <tr data-date="2026-12-01" data-shown="14.62"><td class="nowrap">Dec 1, 2026</td><td>Venmo</td><td class="num">$14.62</td></tr>
-      
-        <tr data-date="2026-12-01" data-shown="24.43"><td class="nowrap">Dec 1, 2026</td><td>Venmo</td><td class="num">$24.43</td></tr>
-      
-        <tr data-date="2026-12-01" data-shown="5.00"><td class="nowrap">Dec 1, 2026</td><td>Venmo</td><td class="num">$5.00</td></tr>
-      
-        <tr data-date="2026-11-30" data-shown="170.00"><td class="nowrap">Nov 30, 2026</td><td>Zelle</td><td class="num">$170.00</td></tr>
-      
-        <tr data-date="2026-11-30" data-shown="24.43"><td class="nowrap">Nov 30, 2026</td><td>Venmo</td><td class="num">$24.43</td></tr>
-      
-        <tr data-date="2026-11-30" data-shown="126.00"><td class="nowrap">Nov 30, 2026</td><td>Zelle</td><td class="num">$126.00</td></tr>
-      
-        <tr data-date="2026-11-27" data-shown="9.71"><td class="nowrap">Nov 27, 2026</td><td>Venmo</td><td class="num">$9.71</td></tr>
-      
-        <tr data-date="2026-11-27" data-shown="9.71"><td class="nowrap">Nov 27, 2026</td><td>Venmo</td><td class="num">$9.71</td></tr>
-      
-        <tr data-date="2026-11-27" data-shown="9.71"><td class="nowrap">Nov 27, 2026</td><td>Venmo</td><td class="num">$9.71</td></tr>
-      
-        <tr data-date="2026-11-27" data-shown="24.43"><td class="nowrap">Nov 27, 2026</td><td>Venmo</td><td class="num">$24.43</td></tr>
-      
-        <tr data-date="2026-11-25" data-shown="10.00"><td class="nowrap">Nov 25, 2026</td><td>Zelle</td><td class="num">$10.00</td></tr>
-      
-        <tr data-date="2026-11-25" data-shown="7.00"><td class="nowrap">Nov 25, 2026</td><td>Zelle</td><td class="num">$7.00</td></tr>
-      
-        <tr data-date="2026-11-25" data-shown="2.85"><td class="nowrap">Nov 25, 2026</td><td>Venmo</td><td class="num">$2.85</td></tr>
-      
-        <tr data-date="2026-11-25" data-shown="9.71"><td class="nowrap">Nov 25, 2026</td><td>Venmo</td><td class="num">$9.71</td></tr>
-      
-        <tr data-date="2026-11-24" data-shown="60.00"><td class="nowrap">Nov 24, 2026</td><td>Zelle</td><td class="num">$60.00</td></tr>
-      
-        <tr data-date="2026-11-23" data-shown="15.00"><td class="nowrap">Nov 23, 2026</td><td>Zelle</td><td class="num">$15.00</td></tr>
-      
-        <tr data-date="2026-11-16" data-shown="48.95"><td class="nowrap">Nov 16, 2026</td><td>Venmo</td><td class="num">$48.95</td></tr>
-      
-        <tr data-date="2026-11-13" data-shown="24.43"><td class="nowrap">Nov 13, 2026</td><td>Venmo</td><td class="num">$24.43</td></tr>
-      
-        <tr data-date="2026-11-12" data-shown="15.00"><td class="nowrap">Nov 12, 2026</td><td>Zelle</td><td class="num">$15.00</td></tr>
-      
-        <tr data-date="2026-11-12" data-shown="14.62"><td class="nowrap">Nov 12, 2026</td><td>Venmo</td><td class="num">$14.62</td></tr>
-      
-        <tr data-date="2026-11-09" data-shown="196.10"><td class="nowrap">Nov 9, 2026</td><td>Venmo</td><td class="num">$196.10</td></tr>
-      
-        <tr data-date="2026-10-26" data-shown="19.42"><td class="nowrap">Oct 26, 2026</td><td>Venmo</td><td class="num">$19.42</td></tr>
-      
-        <tr data-date="2026-10-21" data-shown="24.43"><td class="nowrap">Oct 21, 2026</td><td>Venmo</td><td class="num">$24.43</td></tr>
-      
-        <tr data-date="2026-10-19" data-shown="124.00"><td class="nowrap">Oct 19, 2026</td><td>Cash deposit</td><td class="num">$124.00</td></tr>
-      
-        <tr data-date="2026-10-19" data-shown="27.28"><td class="nowrap">Oct 19, 2026</td><td>Venmo</td><td class="num">$27.28</td></tr>
-      
-        <tr data-date="2026-10-19" data-shown="347.21"><td class="nowrap">Oct 19, 2026</td><td>Venmo</td><td class="num">$347.21</td></tr>
-      
-      </tbody>
-    </table>
-    <p class="rpt-cat-link"><a href="transactions/#cat=in-5050-raffle">See 50/50 Raffle on the Transactions page</a></p>
-    
-  </details>
-  
-  <details class="rpt-cat">
-    <summary>
       <span class="rpt-cat-name">Thanksgiving Squares</span>
-      <span class="rpt-cat-bar hide-sm"><span class="rpt-bar-track"><span class="rpt-bar income" style="width: 13%"></span></span></span>
+      <span class="rpt-cat-bar hide-sm"><span class="rpt-bar-track"><span class="rpt-bar income" style="width: 11%"></span></span></span>
       <span class="rpt-cat-total"><span class="rpt-cat-posted">$967.20</span></span>
     </summary>
     
@@ -1524,7 +1475,7 @@ L 70.4825 30.418706
   <details class="rpt-cat">
     <summary>
       <span class="rpt-cat-name">Tinseltown Silent Auctions</span>
-      <span class="rpt-cat-bar hide-sm"><span class="rpt-bar-track"><span class="rpt-bar income" style="width: 9%"></span></span></span>
+      <span class="rpt-cat-bar hide-sm"><span class="rpt-bar-track"><span class="rpt-bar income" style="width: 8%"></span></span></span>
       <span class="rpt-cat-total"><span class="rpt-cat-posted">$665.77</span></span>
     </summary>
     
@@ -1550,41 +1501,77 @@ L 70.4825 30.418706
   
   <details class="rpt-cat">
     <summary>
-      <span class="rpt-cat-name">Straight Donations</span>
-      <span class="rpt-cat-bar hide-sm"><span class="rpt-bar-track"><span class="rpt-bar income" style="width: 7%"></span></span></span>
-      <span class="rpt-cat-total"><span class="rpt-cat-posted">$571.85</span></span>
+      <span class="rpt-cat-name">50/50 Raffle</span>
+      <span class="rpt-cat-bar hide-sm"><span class="rpt-bar-track"><span class="rpt-bar income" style="width: 16%"></span></span></span>
+      <span class="rpt-cat-total"><span class="rpt-cat-posted">$1,364.04</span><span class="rpt-muted small rpt-cat-planned">+ -$700.00 expected</span></span>
     </summary>
     
     <table>
       <thead><tr><th>Date</th><th>Payment</th><th class="num">Amount</th></tr></thead>
       <tbody>
       
-        <tr data-date="2026-11-12" data-shown="98.00"><td class="nowrap">Nov 12, 2026</td><td>Venmo</td><td class="num">$98.00</td></tr>
+        <tr data-date="2026-12-01" data-shown="14.62"><td class="nowrap">Dec 1, 2026</td><td>Venmo</td><td class="num">$14.62</td></tr>
       
-        <tr data-date="2026-11-09" data-shown="2.25"><td class="nowrap">Nov 9, 2026</td><td>Zelle</td><td class="num">$2.25</td></tr>
+        <tr data-date="2026-12-01" data-shown="24.43"><td class="nowrap">Dec 1, 2026</td><td>Venmo</td><td class="num">$24.43</td></tr>
       
-        <tr data-date="2026-11-04" data-shown="196.10"><td class="nowrap">Nov 4, 2026</td><td>Venmo</td><td class="num">$196.10</td></tr>
+        <tr data-date="2026-12-01" data-shown="5.00"><td class="nowrap">Dec 1, 2026</td><td>Venmo</td><td class="num">$5.00</td></tr>
       
-        <tr data-date="2026-10-19" data-shown="98.00"><td class="nowrap">Oct 19, 2026</td><td>Venmo</td><td class="num">$98.00</td></tr>
+        <tr data-date="2026-11-30" data-shown="170.00"><td class="nowrap">Nov 30, 2026</td><td>Zelle</td><td class="num">$170.00</td></tr>
       
-        <tr data-date="2026-10-16" data-shown="100.00"><td class="nowrap">Oct 16, 2026</td><td>Bank transfer</td><td class="num">$100.00</td></tr>
+        <tr data-date="2026-11-30" data-shown="24.43"><td class="nowrap">Nov 30, 2026</td><td>Venmo</td><td class="num">$24.43</td></tr>
       
-        <tr data-date="2026-10-15" data-shown="75.00"><td class="nowrap">Oct 15, 2026</td><td>Zelle</td><td class="num">$75.00</td></tr>
+        <tr data-date="2026-11-30" data-shown="126.00"><td class="nowrap">Nov 30, 2026</td><td>Zelle</td><td class="num">$126.00</td></tr>
       
-        <tr data-date="2026-10-13" data-shown="1.50"><td class="nowrap">Oct 13, 2026</td><td>Zelle</td><td class="num">$1.50</td></tr>
+        <tr data-date="2026-11-27" data-shown="9.71"><td class="nowrap">Nov 27, 2026</td><td>Venmo</td><td class="num">$9.71</td></tr>
       
-        <tr data-date="2026-10-13" data-shown="1.00"><td class="nowrap">Oct 13, 2026</td><td>Zelle</td><td class="num">$1.00</td></tr>
+        <tr data-date="2026-11-27" data-shown="9.71"><td class="nowrap">Nov 27, 2026</td><td>Venmo</td><td class="num">$9.71</td></tr>
+      
+        <tr data-date="2026-11-27" data-shown="9.71"><td class="nowrap">Nov 27, 2026</td><td>Venmo</td><td class="num">$9.71</td></tr>
+      
+        <tr data-date="2026-11-27" data-shown="24.43"><td class="nowrap">Nov 27, 2026</td><td>Venmo</td><td class="num">$24.43</td></tr>
+      
+        <tr data-date="2026-11-25" data-shown="10.00"><td class="nowrap">Nov 25, 2026</td><td>Zelle</td><td class="num">$10.00</td></tr>
+      
+        <tr data-date="2026-11-25" data-shown="7.00"><td class="nowrap">Nov 25, 2026</td><td>Zelle</td><td class="num">$7.00</td></tr>
+      
+        <tr data-date="2026-11-25" data-shown="2.85"><td class="nowrap">Nov 25, 2026</td><td>Venmo</td><td class="num">$2.85</td></tr>
+      
+        <tr data-date="2026-11-25" data-shown="9.71"><td class="nowrap">Nov 25, 2026</td><td>Venmo</td><td class="num">$9.71</td></tr>
+      
+        <tr data-date="2026-11-24" data-shown="60.00"><td class="nowrap">Nov 24, 2026</td><td>Zelle</td><td class="num">$60.00</td></tr>
+      
+        <tr data-date="2026-11-23" data-shown="15.00"><td class="nowrap">Nov 23, 2026</td><td>Zelle</td><td class="num">$15.00</td></tr>
+      
+        <tr data-date="2026-11-16" data-shown="48.95"><td class="nowrap">Nov 16, 2026</td><td>Venmo</td><td class="num">$48.95</td></tr>
+      
+        <tr data-date="2026-11-13" data-shown="24.43"><td class="nowrap">Nov 13, 2026</td><td>Venmo</td><td class="num">$24.43</td></tr>
+      
+        <tr data-date="2026-11-12" data-shown="15.00"><td class="nowrap">Nov 12, 2026</td><td>Zelle</td><td class="num">$15.00</td></tr>
+      
+        <tr data-date="2026-11-12" data-shown="14.62"><td class="nowrap">Nov 12, 2026</td><td>Venmo</td><td class="num">$14.62</td></tr>
+      
+        <tr data-date="2026-11-09" data-shown="196.10"><td class="nowrap">Nov 9, 2026</td><td>Venmo</td><td class="num">$196.10</td></tr>
+      
+        <tr data-date="2026-10-26" data-shown="19.42"><td class="nowrap">Oct 26, 2026</td><td>Venmo</td><td class="num">$19.42</td></tr>
+      
+        <tr data-date="2026-10-21" data-shown="24.43"><td class="nowrap">Oct 21, 2026</td><td>Venmo</td><td class="num">$24.43</td></tr>
+      
+        <tr data-date="2026-10-19" data-shown="124.00"><td class="nowrap">Oct 19, 2026</td><td>Cash deposit</td><td class="num">$124.00</td></tr>
+      
+        <tr data-date="2026-10-19" data-shown="27.28"><td class="nowrap">Oct 19, 2026</td><td>Venmo</td><td class="num">$27.28</td></tr>
+      
+        <tr data-date="2026-10-19" data-shown="347.21"><td class="nowrap">Oct 19, 2026</td><td>Venmo</td><td class="num">$347.21</td></tr>
       
       </tbody>
     </table>
-    <p class="rpt-cat-link"><a href="transactions/#cat=in-straight-donations">See Straight Donations on the Transactions page</a></p>
+    <p class="rpt-cat-link"><a href="transactions/#cat=in-5050-raffle">See 50/50 Raffle on the Transactions page</a></p>
     
   </details>
   
   <details class="rpt-cat">
     <summary>
       <span class="rpt-cat-name">Gear Cleaning Fundraiser</span>
-      <span class="rpt-cat-bar hide-sm"><span class="rpt-bar-track"><span class="rpt-bar income" style="width: 7%"></span></span></span>
+      <span class="rpt-cat-bar hide-sm"><span class="rpt-bar-track"><span class="rpt-bar income" style="width: 6%"></span></span></span>
       <span class="rpt-cat-total"><span class="rpt-cat-posted">$510.01</span></span>
     </summary>
     
@@ -1757,7 +1744,7 @@ L 70.4825 30.418706
   <details class="rpt-cat">
     <summary>
       <span class="rpt-cat-name">Fill the Cup Raffle</span>
-      <span class="rpt-cat-bar hide-sm"><span class="rpt-bar-track"><span class="rpt-bar income" style="width: 3%"></span></span></span>
+      <span class="rpt-cat-bar hide-sm"><span class="rpt-bar-track"><span class="rpt-bar income" style="width: 2%"></span></span></span>
       <span class="rpt-cat-total"><span class="rpt-cat-posted">$200.00</span></span>
     </summary>
     
@@ -2745,7 +2732,7 @@ z
 
 
 
-<p class="rpt-note">Updated December 4, 2026. Questions about the team's finances? Use the email address at the bottom of this page.</p>
+<p class="rpt-note">Updated December 6, 2026. Questions about the team's finances? Use the email address at the bottom of this page.</p>
 
       </div>
     </main>
