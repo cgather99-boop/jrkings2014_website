@@ -1189,3 +1189,51 @@ a.pay-card:hover, button.pay-card:hover { border-color: var(--primary); }
   .header-social a { width: 32px; height: 32px; }
   .header-social svg { width: 16px; height: 16px; }
 }
+
+/* ---------- Sponsor announcement banner ---------- */
+.announcement {
+  display: flex;
+  align-items: center;
+  gap: 18px 24px;
+  margin: 0 0 18px;
+  padding: 18px 22px;
+  border-radius: var(--radius);
+  border: 2px solid var(--accent);
+  background: linear-gradient(120deg, var(--primary) 0%, color-mix(in srgb, var(--primary), #000 25%) 100%);
+  color: #fff;
+  box-shadow: var(--shadow);
+}
+.announcement.is-link { cursor: pointer; }
+.announcement-logo {
+  flex: 0 0 auto;
+  width: min(260px, 38%);
+  padding: 10px 14px;
+  background: #fff;
+  border-radius: 10px;
+}
+.announcement-logo img { display: block; width: 100%; height: auto; }
+.announcement-body { flex: 1 1 auto; min-width: 0; }
+.announcement-kicker {
+  margin: 0 0 2px;
+  font-size: 0.8rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--accent);
+}
+.announcement-title { margin: 0; font-size: 1.5rem; line-height: 1.2; color: #fff; }
+.announcement-text { margin: 4px 0 0; opacity: 0.9; }
+.announcement-thanks {
+  flex: 0 0 auto;
+  margin: 0;
+  font-size: 2.4rem;
+  font-weight: 800;
+  font-style: italic;
+  color: var(--accent);
+  transform: rotate(-4deg);
+}
+@container (max-width: 620px) {
+  .announcement { flex-wrap: wrap; justify-content: center; text-align: center; }
+  .announcement-logo { width: min(280px, 100%); }
+  .announcement-thanks { font-size: 2rem; }
+}

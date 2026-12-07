@@ -203,6 +203,16 @@
 
 
 
+  "announcement": {
+    "kicker": "Welcome our newest Gold Sponsor",
+    "title": "Adoumié Family Foundation",
+    "text": "Thank you for helping our players get to Quebec!",
+    "thanks": "Merci!",
+    "logo": "Images/Adoumie Logo.PNG",
+    "logoAlt": "Adoumié Family Foundation",
+    "link": "#sponsors"
+  },
+
   "sponsors": {
     "title": "Our Sponsors",
     "text": "Thank you to the businesses helping our players get to Quebec!",

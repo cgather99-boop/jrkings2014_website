@@ -945,6 +945,34 @@ function renderPlayers(players = []) {
   }
 }
 
+// Announcement banner at the top of the home page (data.json "announcement"): logo, kicker, name, thanks.
+function renderAnnouncement(a) {
+  const section = $('announcement');
+  if (!section || !a || !a.title) return;
+  section.replaceChildren();
+  if (a.logo) {
+    const box = el('div', 'announcement-logo');
+    const img = el('img');
+    img.src = a.logo;
+    img.alt = a.logoAlt || a.title;
+    box.appendChild(img);
+    section.appendChild(box);
+  }
+  const body = el('div', 'announcement-body');
+  if (a.kicker) body.appendChild(el('p', 'announcement-kicker', a.kicker));
+  const title = el('h2', 'announcement-title', a.title);
+  title.id = 'announcement-title';
+  body.appendChild(title);
+  if (a.text) body.appendChild(el('p', 'announcement-text', a.text));
+  section.appendChild(body);
+  if (a.thanks) section.appendChild(el('p', 'announcement-thanks', a.thanks));
+  if (a.link) {
+    section.classList.add('is-link');
+    section.addEventListener('click', () => { window.location.hash = a.link.replace(/^#/, ''); });
+  }
+  section.hidden = false;
+}
+
 // ---------- boot ----------
 
 async function init() {
@@ -965,6 +993,7 @@ async function init() {
     const players = (data.players || []).filter((p) => p?.active !== false);
 
     renderDonorTicker(data.donorTicker, players);
+    renderAnnouncement(data.announcement);
     renderTeamPhoto(data.teamPhoto);
     renderFundraisingAlert(data.fundraisingAlert, players, data.team);
     renderAbout(data.about);

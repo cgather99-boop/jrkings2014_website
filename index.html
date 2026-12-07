@@ -9,7 +9,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Pacifico&display=swap">
   <link rel="stylesheet" href="theme.css?v=6">
-  <link rel="stylesheet" href="styles.css?v=31">
+  <link rel="stylesheet" href="styles.css?v=32">
 </head>
 <body data-page="home">
   <!-- Header, sidebar, and footer are filled in by app.js (shared across pages). -->
@@ -24,6 +24,9 @@
 
     <main class="content">
       <div id="error" class="error" hidden></div>
+
+      <!-- Sponsor announcement banner: filled in from data.json "announcement" by app.js. -->
+      <section id="announcement" class="announcement" aria-labelledby="announcement-title" hidden></section>
 
       <div class="home-grid">
         <div class="home-main">
@@ -180,6 +183,6 @@
 
   <footer id="site-footer" class="site-footer"></footer>
 
-  <script src="app.js?v=31"></script>
+  <script src="app.js?v=32"></script>
 </body>
 </html>
