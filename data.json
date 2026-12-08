@@ -97,7 +97,7 @@
   "fiftyFifty": {
     "kicker": "50/50 Raffle",
     "title": "Feeling lucky?",
-    "jackpot": 682,
+    "jackpot": 706,
     "jackpotNote": "50% to the winner · 50% to our team",
     "drawDate": "2026-12-31",
     "drawTime": "19:00",
@@ -172,7 +172,7 @@
 
   "goal": {
     "target": 48085,
-    "raised": 21720,
+    "raised": 23139,
     "planned": 21952,
     "purpose": "Help us make it to Quebec!",
     "deadline": "2027-02-08"
