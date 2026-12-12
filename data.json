@@ -172,7 +172,7 @@
 
   "goal": {
     "target": 48085,
-    "raised": 23139,
+    "raised": 23538,
     "planned": 21952,
     "purpose": "Help us make it to Quebec!",
     "deadline": "2027-02-08"
@@ -192,7 +192,7 @@
     { "number": 91, "name": "Micah Song", "position": "Forward", "photo": "Images/Headshots/Micah.png", "flyer": "", "thankYou": "", "supporters": ["Master Toys & Novelties","Charlotte Conn","Emery Kim","The Engstroms","Austin & Esther Chung","TOSHIMACLAN","The Nguy Family","Miles Kalavsky","Ikegami Family","Remy Dam & Family","The Yap Family","Lee Family","Joy & Kai","Cousin Juni & Family","Song Grandparents","The Sungs","South Pas Crew","Yoo Grandparents","DENNIS JISUK PARK","PML 10BB DOUBLE CHAMPS ‘23-‘24","Carmen Busch","MN Fam","Jennifer Freeman","The Kim Family","Puckbusters Hockey Club","Beech St","Jeremy Wong","Eemos"] },
     { "number": 78, "name": "Milo Su", "position": "Forward", "photo": "Images/Headshots/Milo.png", "flyer": "", "thankYou": "", "supporters": [] },
     { "number": 44, "name": "Nicolas Van Den Bosch", "position": "Defense", "photo": "Images/Headshots/Nick.png", "flyer": "", "thankYou": "", "supporters": ["Harrison Hanner-Zhang","Eric Carlsson-Zhang","Senna Hanner-Zhang","Marcella Ruiz","Lindon LU"] },
-    { "number": 79, "name": "Nixon Tebo", "position": "Forward", "photo": "Images/Headshots/Nixon.png", "flyer": "", "thankYou": "", "supporters": ["Adam Lem","David Tebo","Ashley & Andrew Tebo","Perry Rubin","Sharon Rubin","Penguin Skate"] },
+    { "number": 79, "name": "Nixon Tebo", "position": "Forward", "photo": "Images/Headshots/Nixon.png", "flyer": "", "thankYou": "", "supporters": ["Adam Lem","David Tebo","Ashley & Andrew Tebo","Perry Rubin","Sharon Rubin","Penguin Skate","Grandma Eileen","Grandpa Dave"] },
     { "number": 87, "name": "Tristan Chang", "position": "Forward", "photo": "Images/Headshots/Tristan.png", "flyer": "", "thankYou": "", "supporters": ["Kaden K #45","James Phan"] },
     { "number": 50, "name": "Vance Seeley", "position": "Forward", "photo": "Images/Headshots/Vance.png", "flyer": "", "thankYou": "", "supporters": ["Mom & Dad","Aunty Katrina","Mr Cush & Ms Clair","Alix","Aunty Alicia","Aunty Augusta","Lori Tostado","Mack Lester","Cooper","Steve & Jaunice MacQueen","Grandma Kath","Lucina Lopez","Cooper Clan","Grandma Sue & Richard","The Webb Family","Paddle House","Boyd Family","Olafsen Surfboard Shaping","Debbi Segal Roy","Andrew StCyr","Eric Britton","The Hammonds","Sharma #35","The Leflem Family","Pelican@Blue Mango Surf","Miss Katie & Sumner","Grandpa Lito","Grandma Trish & Harry White","The Gage's","MAX #1"] },
     { "number": 71, "name": "Vincent Yang", "position": "Defense", "photo": "Images/Headshots/Vincent.png", "flyer": "", "thankYou": "", "supporters": [] }
